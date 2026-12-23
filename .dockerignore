@@ -1,0 +1,18 @@
+.env
+.env.*
+.git
+.github
+node_modules
+vendor
+docs
+tests
+public/build
+public/hot
+*.log
+.phpunit.result.cache
+
+# A cache made on a PC lists developer packages that the live site does not have.
+bootstrap/cache/*.php
+storage/framework/sessions/*
+storage/framework/views/*
+!storage/framework/**/.gitignore

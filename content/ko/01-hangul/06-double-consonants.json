@@ -1,0 +1,48 @@
+{
+    "key": "ko-hangul-06",
+    "title": "Double consonants",
+    "position": 6,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-06-kk",
+            "text": "ㄲ",
+            "meaning": "kk",
+            "pronunciation": "kk",
+            "spoken_text": "까",
+            "note": "Tense your throat and let out almost no air. Close to the k in \"sky\"."
+        },
+        {
+            "key": "ko-hangul-06-tt",
+            "text": "ㄸ",
+            "meaning": "tt",
+            "pronunciation": "tt",
+            "spoken_text": "따",
+            "note": "Tense, with almost no air. Close to the t in \"stay\"."
+        },
+        {
+            "key": "ko-hangul-06-pp",
+            "text": "ㅃ",
+            "meaning": "pp",
+            "pronunciation": "pp",
+            "spoken_text": "빠",
+            "note": "Tense, with almost no air. Close to the p in \"spy\"."
+        },
+        {
+            "key": "ko-hangul-06-ss",
+            "text": "ㅆ",
+            "meaning": "ss",
+            "pronunciation": "ss",
+            "spoken_text": "싸",
+            "note": "A tense, sharper s than ㅅ."
+        },
+        {
+            "key": "ko-hangul-06-jj",
+            "text": "ㅉ",
+            "meaning": "jj",
+            "pronunciation": "jj",
+            "spoken_text": "짜",
+            "note": "A tense j, with almost no air."
+        }
+    ]
+}

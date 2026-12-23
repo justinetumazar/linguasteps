@@ -1,0 +1,63 @@
+{
+    "key": "ko-hangul-09",
+    "title": "Final consonants",
+    "position": 9,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-09-ak",
+            "text": "악",
+            "meaning": "ak",
+            "pronunciation": "ak",
+            "note": "A consonant under the vowel ends the syllable. For k, stop the sound without letting the air out. ㅋ and ㄲ sound the same here.",
+            "tiles": ["ㅇ", "ㅏ", "ㄱ"]
+        },
+        {
+            "key": "ko-hangul-09-an",
+            "text": "안",
+            "meaning": "an",
+            "pronunciation": "an",
+            "note": "Ends with n, tongue behind the top teeth.",
+            "tiles": ["ㅇ", "ㅏ", "ㄴ"]
+        },
+        {
+            "key": "ko-hangul-09-at",
+            "text": "앋",
+            "meaning": "at",
+            "pronunciation": "at",
+            "note": "Ends with a t that you do not let out. ㅅ, ㅆ, ㅈ, ㅊ, ㅌ and ㅎ sound the same here."
+        },
+        {
+            "key": "ko-hangul-09-al",
+            "text": "알",
+            "meaning": "al",
+            "pronunciation": "al",
+            "note": "At the end, ㄹ is an l. Keep your tongue touching the top of your mouth.",
+            "tiles": ["ㅇ", "ㅏ", "ㄹ"]
+        },
+        {
+            "key": "ko-hangul-09-am",
+            "text": "암",
+            "meaning": "am",
+            "pronunciation": "am",
+            "note": "Ends with closed lips.",
+            "tiles": ["ㅇ", "ㅏ", "ㅁ"]
+        },
+        {
+            "key": "ko-hangul-09-ap",
+            "text": "압",
+            "meaning": "ap",
+            "pronunciation": "ap",
+            "note": "Close your lips and do not let the air out. ㅍ sounds the same here.",
+            "tiles": ["ㅇ", "ㅏ", "ㅂ"]
+        },
+        {
+            "key": "ko-hangul-09-ang",
+            "text": "앙",
+            "meaning": "ang",
+            "pronunciation": "ang",
+            "note": "The first ㅇ is silent. The last ㅇ is the ng in \"song\".",
+            "tiles": ["ㅇ", "ㅏ", "ㅇ"]
+        }
+    ]
+}

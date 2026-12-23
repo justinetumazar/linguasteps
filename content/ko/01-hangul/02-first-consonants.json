@@ -1,0 +1,88 @@
+{
+    "key": "ko-hangul-02",
+    "title": "First consonants",
+    "position": 2,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-02-g",
+            "text": "ㄱ",
+            "meaning": "g",
+            "pronunciation": "g",
+            "spoken_text": "가",
+            "note": "Between g and k. A consonant needs a vowel to be heard, so you will hear 가 (ga)."
+        },
+        {
+            "key": "ko-hangul-02-n",
+            "text": "ㄴ",
+            "meaning": "n",
+            "pronunciation": "n",
+            "spoken_text": "나",
+            "note": "Like the n in \"no\"."
+        },
+        {
+            "key": "ko-hangul-02-d",
+            "text": "ㄷ",
+            "meaning": "d",
+            "pronunciation": "d",
+            "spoken_text": "다",
+            "note": "Between d and t."
+        },
+        {
+            "key": "ko-hangul-02-r",
+            "text": "ㄹ",
+            "meaning": "r / l",
+            "pronunciation": "r",
+            "spoken_text": "라",
+            "note": "A quick tap of the tongue, between r and l."
+        },
+        {
+            "key": "ko-hangul-02-m",
+            "text": "ㅁ",
+            "meaning": "m",
+            "pronunciation": "m",
+            "spoken_text": "마",
+            "note": "Like the m in \"moon\"."
+        },
+        {
+            "key": "ko-hangul-02-go",
+            "text": "고",
+            "meaning": "go",
+            "pronunciation": "go",
+            "note": "ㅗ is a wide vowel, so the consonant sits above it.",
+            "tiles": ["ㄱ", "ㅗ"]
+        },
+        {
+            "key": "ko-hangul-02-nu",
+            "text": "누",
+            "meaning": "nu",
+            "pronunciation": "nu",
+            "note": "ㅜ is also wide, so ㄴ sits above it.",
+            "tiles": ["ㄴ", "ㅜ"]
+        },
+        {
+            "key": "ko-hangul-02-deo",
+            "text": "더",
+            "meaning": "deo",
+            "pronunciation": "deo",
+            "note": "ㅓ is a tall vowel, so the consonant sits on its left.",
+            "tiles": ["ㄷ", "ㅓ"]
+        },
+        {
+            "key": "ko-hangul-02-ri",
+            "text": "리",
+            "meaning": "ri",
+            "pronunciation": "ri",
+            "note": "ㅣ is also tall, so ㄹ sits on its left.",
+            "tiles": ["ㄹ", "ㅣ"]
+        },
+        {
+            "key": "ko-hangul-02-mu",
+            "text": "무",
+            "meaning": "mu",
+            "pronunciation": "mu",
+            "note": "Read from top to bottom: ㅁ, then ㅜ.",
+            "tiles": ["ㅁ", "ㅜ"]
+        }
+    ]
+}

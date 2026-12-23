@@ -1,0 +1,40 @@
+{
+    "key": "ko-hangul-05",
+    "title": "Strong-breath consonants",
+    "position": 5,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-05-k",
+            "text": "ㅋ",
+            "meaning": "k",
+            "pronunciation": "k",
+            "spoken_text": "카",
+            "note": "ㄱ with an extra line and a strong puff of air. Hold a hand to your mouth to feel it."
+        },
+        {
+            "key": "ko-hangul-05-t",
+            "text": "ㅌ",
+            "meaning": "t",
+            "pronunciation": "t",
+            "spoken_text": "타",
+            "note": "ㄷ with an extra line and a strong puff of air."
+        },
+        {
+            "key": "ko-hangul-05-p",
+            "text": "ㅍ",
+            "meaning": "p",
+            "pronunciation": "p",
+            "spoken_text": "파",
+            "note": "The strong-breath partner of ㅂ. Like the p in \"pie\"."
+        },
+        {
+            "key": "ko-hangul-05-ch",
+            "text": "ㅊ",
+            "meaning": "ch",
+            "pronunciation": "ch",
+            "spoken_text": "차",
+            "note": "ㅈ with an extra line and a strong puff of air. Like the ch in \"chair\"."
+        }
+    ]
+}

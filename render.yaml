@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: linguasteps
+    runtime: docker
+    plan: free
+    region: singapore
+    # Publish only after the tests on GitHub pass.
+    autoDeployTrigger: checksPass
+    # Not /up: it still answers when every real page fails.
+    healthCheckPath: /
+    envVars:
+      - key: APP_NAME
+        value: LinguaSteps
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      # Render asks for this once. Never write the key here.
+      - key: APP_KEY
+        sync: false
+      - key: LOG_CHANNEL
+        value: stderr
+      # Laravel's defaults need a database, which stage 1 does not have.
+      - key: SESSION_DRIVER
+        value: cookie
+      - key: SESSION_SECURE_COOKIE
+        value: "true"
+      - key: CACHE_STORE
+        value: file

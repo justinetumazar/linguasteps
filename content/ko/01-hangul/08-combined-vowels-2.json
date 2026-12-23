@@ -1,0 +1,67 @@
+{
+    "key": "ko-hangul-08",
+    "title": "Combined vowels 2",
+    "position": 8,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-08-wa",
+            "text": "ㅘ",
+            "meaning": "wa",
+            "pronunciation": "wa",
+            "spoken_text": "와",
+            "note": "ㅗ + ㅏ, said quickly together."
+        },
+        {
+            "key": "ko-hangul-08-wae",
+            "text": "ㅙ",
+            "meaning": "wae",
+            "pronunciation": "wae",
+            "spoken_text": "왜",
+            "note": "ㅗ + ㅐ. Close to the we in \"wet\".",
+            "sound_group": "wae-oe-we"
+        },
+        {
+            "key": "ko-hangul-08-oe",
+            "text": "ㅚ",
+            "meaning": "oe",
+            "pronunciation": "oe",
+            "spoken_text": "외",
+            "note": "ㅗ + ㅣ. Most speakers say it the same as ㅙ and ㅞ.",
+            "sound_group": "wae-oe-we"
+        },
+        {
+            "key": "ko-hangul-08-wo",
+            "text": "ㅝ",
+            "meaning": "wo",
+            "pronunciation": "wo",
+            "spoken_text": "워",
+            "note": "ㅜ + ㅓ. Close to the wo in \"wonder\"."
+        },
+        {
+            "key": "ko-hangul-08-we",
+            "text": "ㅞ",
+            "meaning": "we",
+            "pronunciation": "we",
+            "spoken_text": "웨",
+            "note": "ㅜ + ㅔ. Sounds like ㅙ and ㅚ, and is the rarest of the three.",
+            "sound_group": "wae-oe-we"
+        },
+        {
+            "key": "ko-hangul-08-wi",
+            "text": "ㅟ",
+            "meaning": "wi",
+            "pronunciation": "wi",
+            "spoken_text": "위",
+            "note": "ㅜ + ㅣ. Like the wee in \"week\"."
+        },
+        {
+            "key": "ko-hangul-08-ui",
+            "text": "ㅢ",
+            "meaning": "ui",
+            "pronunciation": "ui",
+            "spoken_text": "의",
+            "note": "ㅡ + ㅣ. Start with flat lips, then slide quickly to ㅣ."
+        }
+    ]
+}

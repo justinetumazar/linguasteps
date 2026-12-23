@@ -1,0 +1,44 @@
+{
+    "key": "ko-hangul-07",
+    "title": "Combined vowels 1",
+    "position": 7,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-07-ae",
+            "text": "ㅐ",
+            "meaning": "ae",
+            "pronunciation": "ae",
+            "spoken_text": "애",
+            "note": "ㅏ + ㅣ. Most speakers now say it the same as ㅔ, close to the e in \"bed\".",
+            "sound_group": "ae-e"
+        },
+        {
+            "key": "ko-hangul-07-e",
+            "text": "ㅔ",
+            "meaning": "e",
+            "pronunciation": "e",
+            "spoken_text": "에",
+            "note": "ㅓ + ㅣ. Sounds like ㅐ today, so learn the spelling of each word.",
+            "sound_group": "ae-e"
+        },
+        {
+            "key": "ko-hangul-07-yae",
+            "text": "ㅒ",
+            "meaning": "yae",
+            "pronunciation": "yae",
+            "spoken_text": "얘",
+            "note": "ㅑ + ㅣ. ㅐ with a y sound. It is rare.",
+            "sound_group": "yae-ye"
+        },
+        {
+            "key": "ko-hangul-07-ye",
+            "text": "ㅖ",
+            "meaning": "ye",
+            "pronunciation": "ye",
+            "spoken_text": "예",
+            "note": "ㅕ + ㅣ. ㅔ with a y sound, like the ye in \"yes\".",
+            "sound_group": "yae-ye"
+        }
+    ]
+}

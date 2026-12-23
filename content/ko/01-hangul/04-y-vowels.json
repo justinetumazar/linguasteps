@@ -1,0 +1,40 @@
+{
+    "key": "ko-hangul-04",
+    "title": "Y-vowels",
+    "position": 4,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-04-ya",
+            "text": "ㅑ",
+            "meaning": "ya",
+            "pronunciation": "ya",
+            "spoken_text": "야",
+            "note": "ㅏ with a second short line. The extra line adds a y sound."
+        },
+        {
+            "key": "ko-hangul-04-yeo",
+            "text": "ㅕ",
+            "meaning": "yeo",
+            "pronunciation": "yeo",
+            "spoken_text": "여",
+            "note": "ㅓ with a second short line: y + eo."
+        },
+        {
+            "key": "ko-hangul-04-yo",
+            "text": "ㅛ",
+            "meaning": "yo",
+            "pronunciation": "yo",
+            "spoken_text": "요",
+            "note": "ㅗ with a second short line: y + o."
+        },
+        {
+            "key": "ko-hangul-04-yu",
+            "text": "ㅠ",
+            "meaning": "yu",
+            "pronunciation": "yu",
+            "spoken_text": "유",
+            "note": "ㅜ with a second short line. Sounds like \"you\"."
+        }
+    ]
+}

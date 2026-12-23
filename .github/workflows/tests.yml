@@ -1,0 +1,67 @@
+name: Tests
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.5"
+          extensions: intl
+          coverage: none
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: composer install --no-interaction --prefer-dist
+      - run: npm ci
+
+      # A throwaway key: the tests need one, and no real key belongs on GitHub.
+      - run: echo "APP_KEY=base64:$(openssl rand -base64 32)" >> "$GITHUB_ENV"
+
+      - run: php vendor/bin/pint --test
+      - run: php artisan test
+      - run: npm test
+      - run: npm run build
+
+  # Builds and opens the same image as Render, so a broken one is found here first.
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - run: docker build -t linguasteps .
+
+      - name: Start the site
+        run: >
+          docker run -d --name site -p 10000:10000
+          -e APP_ENV=production
+          -e APP_KEY="base64:$(openssl rand -base64 32)"
+          -e LOG_CHANNEL=stderr
+          -e SESSION_DRIVER=cookie
+          -e CACHE_STORE=file
+          linguasteps
+
+      - name: Open the pages and the CSS
+        run: |
+          site=http://localhost:10000
+          curl -fsS --retry 10 --retry-delay 2 --retry-all-errors -o home.html "$site/"
+          for page in lessons/ko-hangul-01 lessons/ko-hangul-01/quiz review; do
+            curl -fsS -o /dev/null "$site/$page"
+          done
+          css=$(grep -o 'build/assets/app-[^"]*\.css' home.html | head -n 1)
+          test -n "$css"
+          curl -fsS -o /dev/null "$site/$css"
+
+      - name: Show the site's log
+        if: failure()
+        run: docker logs site

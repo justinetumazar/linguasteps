@@ -1,0 +1,88 @@
+{
+    "key": "ko-hangul-10",
+    "title": "Reading real words",
+    "position": 10,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-10-tree",
+            "text": "나무",
+            "meaning": "tree",
+            "pronunciation": "namu",
+            "note": "Two syllables: 나 + 무.",
+            "tiles": ["ㄴ", "ㅏ", "ㅁ", "ㅜ"]
+        },
+        {
+            "key": "ko-hangul-10-milk",
+            "text": "우유",
+            "meaning": "milk",
+            "pronunciation": "uyu",
+            "note": "Both ㅇ are silent.",
+            "tiles": ["ㅇ", "ㅜ", "ㅇ", "ㅠ"]
+        },
+        {
+            "key": "ko-hangul-10-sea",
+            "text": "바다",
+            "meaning": "sea",
+            "pronunciation": "bada",
+            "note": "Between two vowels, ㄷ sounds like a clear d.",
+            "tiles": ["ㅂ", "ㅏ", "ㄷ", "ㅏ"]
+        },
+        {
+            "key": "ko-hangul-10-coffee",
+            "text": "커피",
+            "meaning": "coffee",
+            "pronunciation": "keopi",
+            "note": "Borrowed from English. Korean has no f, so ㅍ is used.",
+            "tiles": ["ㅋ", "ㅓ", "ㅍ", "ㅣ"]
+        },
+        {
+            "key": "ko-hangul-10-bread",
+            "text": "빵",
+            "meaning": "bread",
+            "pronunciation": "ppang",
+            "note": "Starts with tense ㅃ and ends with ng.",
+            "tiles": ["ㅃ", "ㅏ", "ㅇ"]
+        },
+        {
+            "key": "ko-hangul-10-house",
+            "text": "집",
+            "meaning": "house",
+            "pronunciation": "jip",
+            "note": "The final ㅂ is a p that you do not let out.",
+            "tiles": ["ㅈ", "ㅣ", "ㅂ"]
+        },
+        {
+            "key": "ko-hangul-10-water",
+            "text": "물",
+            "meaning": "water",
+            "pronunciation": "mul",
+            "note": "The final ㄹ is an l.",
+            "tiles": ["ㅁ", "ㅜ", "ㄹ"]
+        },
+        {
+            "key": "ko-hangul-10-korea",
+            "text": "한국",
+            "meaning": "Korea",
+            "pronunciation": "hanguk",
+            "note": "Two syllables: 한 + 국. The final ㄱ is a k that you do not let out.",
+            "tiles": ["ㅎ", "ㅏ", "ㄴ", "ㄱ", "ㅜ", "ㄱ"]
+        },
+        {
+            "key": "ko-hangul-10-music",
+            "text": "음악",
+            "meaning": "music",
+            "pronunciation": "eumak",
+            "note": "The final ㅁ moves into the silent ㅇ after it, so it sounds like 으막.",
+            "tiles": ["ㅇ", "ㅡ", "ㅁ", "ㅇ", "ㅏ", "ㄱ"]
+        },
+        {
+            "key": "ko-hangul-10-korean",
+            "text": "한국어",
+            "meaning": "Korean language",
+            "pronunciation": "hangugeo",
+            "note": "The final ㄱ of 국 moves into the silent ㅇ after it, so it sounds like 한구거.",
+            "tiles": ["ㅎ", "ㅏ", "ㄴ", "ㄱ", "ㅜ", "ㄱ", "ㅇ", "ㅓ"]
+        }
+    ]
+}

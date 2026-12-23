@@ -1,0 +1,80 @@
+{
+    "key": "ko-hangul-03",
+    "title": "More consonants",
+    "position": 3,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-03-b",
+            "text": "ㅂ",
+            "meaning": "b",
+            "pronunciation": "b",
+            "spoken_text": "바",
+            "note": "Between b and p."
+        },
+        {
+            "key": "ko-hangul-03-s",
+            "text": "ㅅ",
+            "meaning": "s",
+            "pronunciation": "s",
+            "spoken_text": "사",
+            "note": "Like a soft s. Before ㅣ it sounds like \"sh\": 시 is close to \"she\"."
+        },
+        {
+            "key": "ko-hangul-03-ng",
+            "text": "ㅇ",
+            "meaning": "silent / ng",
+            "pronunciation": "silent, or ng",
+            "spoken_text": "아",
+            "note": "Silent at the start of a syllable. At the end it is the ng in \"song\", which comes in lesson 9."
+        },
+        {
+            "key": "ko-hangul-03-j",
+            "text": "ㅈ",
+            "meaning": "j",
+            "pronunciation": "j",
+            "spoken_text": "자",
+            "note": "Between j and ch."
+        },
+        {
+            "key": "ko-hangul-03-h",
+            "text": "ㅎ",
+            "meaning": "h",
+            "pronunciation": "h",
+            "spoken_text": "하",
+            "note": "Like the h in \"hat\"."
+        },
+        {
+            "key": "ko-hangul-03-bi",
+            "text": "비",
+            "meaning": "bi",
+            "pronunciation": "bi",
+            "note": "It is also the word for rain.",
+            "tiles": ["ㅂ", "ㅣ"]
+        },
+        {
+            "key": "ko-hangul-03-so",
+            "text": "소",
+            "meaning": "so",
+            "pronunciation": "so",
+            "note": "It is also the word for cow.",
+            "tiles": ["ㅅ", "ㅗ"]
+        },
+        {
+            "key": "ko-hangul-03-ju",
+            "text": "주",
+            "meaning": "ju",
+            "pronunciation": "ju",
+            "note": "ㅈ sits above the wide vowel ㅜ.",
+            "tiles": ["ㅈ", "ㅜ"]
+        },
+        {
+            "key": "ko-hangul-03-ho",
+            "text": "호",
+            "meaning": "ho",
+            "pronunciation": "ho",
+            "note": "ㅎ sits above the wide vowel ㅗ.",
+            "tiles": ["ㅎ", "ㅗ"]
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-sans: ui-sans-serif, system-ui, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+}
+
+@layer components {
+    .button {
+        @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg border border-neutral-400 px-4 py-2 hover:bg-neutral-100 dark:border-neutral-600 dark:hover:bg-neutral-800;
+    }
+
+    .button-main {
+        @apply border-transparent bg-neutral-900 text-white hover:bg-neutral-700 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-300;
+    }
+
+    .muted {
+        @apply text-sm text-neutral-600 dark:text-neutral-400;
+    }
+}

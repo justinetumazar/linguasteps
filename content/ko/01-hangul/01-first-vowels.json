@@ -1,0 +1,56 @@
+{
+    "key": "ko-hangul-01",
+    "title": "First vowels",
+    "position": 1,
+    "is_checked": false,
+    "items": [
+        {
+            "key": "ko-hangul-01-a",
+            "text": "ㅏ",
+            "meaning": "a",
+            "pronunciation": "a",
+            "spoken_text": "아",
+            "note": "Like the a in \"father\". A vowel is never written alone: it needs ㅇ, which is silent here, so ㅏ becomes 아."
+        },
+        {
+            "key": "ko-hangul-01-eo",
+            "text": "ㅓ",
+            "meaning": "eo",
+            "pronunciation": "eo",
+            "spoken_text": "어",
+            "note": "Close to the u in \"sun\". Keep your lips relaxed, not round."
+        },
+        {
+            "key": "ko-hangul-01-o",
+            "text": "ㅗ",
+            "meaning": "o",
+            "pronunciation": "o",
+            "spoken_text": "오",
+            "note": "Close to the o in \"go\", but short and steady. Round your lips."
+        },
+        {
+            "key": "ko-hangul-01-u",
+            "text": "ㅜ",
+            "meaning": "u",
+            "pronunciation": "u",
+            "spoken_text": "우",
+            "note": "Like the oo in \"moon\". Round your lips."
+        },
+        {
+            "key": "ko-hangul-01-eu",
+            "text": "ㅡ",
+            "meaning": "eu",
+            "pronunciation": "eu",
+            "spoken_text": "으",
+            "note": "English has no exact match. Say oo as in \"moon\", but spread your lips flat instead of rounding them."
+        },
+        {
+            "key": "ko-hangul-01-i",
+            "text": "ㅣ",
+            "meaning": "i",
+            "pronunciation": "i",
+            "spoken_text": "이",
+            "note": "Like the ee in \"see\"."
+        }
+    ]
+}
