@@ -61,21 +61,21 @@ function continueReview() {
                 <ProgressBar label="Cards reviewed" :value="Math.min(position, session.length)" :max="session.length" />
             </div>
 
-            <div aria-live="polite" class="flex flex-1 flex-col items-center justify-center gap-4 text-center">
-                <p lang="ko" class="text-7xl font-semibold break-keep sm:text-8xl">{{ card.text }}</p>
-                <template v-if="isShown">
-                    <p class="text-xl">{{ card.meaning }}</p>
+            <div aria-live="polite" :class="isShown ? 'card' : 'card-front'">
+                <p lang="ko" class="korean">{{ card.text }}</p>
+                <div v-if="isShown" class="card-details">
+                    <p class="text-xl lg:text-3xl">{{ card.meaning }}</p>
                     <p v-if="card.pronunciation !== card.meaning" class="muted">{{ card.pronunciation }}</p>
                     <HearButton :key="card.key" :text="card.spokenText" :audio-file="card.audioFile" />
                     <p v-if="card.note" class="max-w-md">{{ card.note }}</p>
-                </template>
+                </div>
             </div>
 
-            <div v-if="isShown" class="grid grid-cols-2 gap-3">
+            <div v-if="isShown" class="grid grid-cols-2 gap-3 lg:mx-auto lg:w-full lg:max-w-2xl">
                 <button type="button" class="button" @click="answer(false)">Didn't know</button>
                 <button type="button" class="button" @click="answer(true)">Knew it</button>
             </div>
-            <button v-else type="button" class="button button-main" @click="isShown = true">Show answer</button>
+            <button v-else type="button" class="button button-main lg:min-w-64 lg:self-center" @click="isShown = true">Show answer</button>
         </template>
 
         <div v-else role="status" class="flex flex-1 flex-col justify-center gap-4">

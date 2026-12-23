@@ -4,6 +4,13 @@
     --font-sans: ui-sans-serif, system-ui, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
 }
 
+@layer base {
+    /* Grows text, buttons and spacing together, so a large monitor is filled and not just stretched. */
+    html {
+        font-size: clamp(1rem, 0.8rem + 0.35vw, 1.75rem);
+    }
+}
+
 @layer components {
     .button {
         @apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg border border-neutral-400 px-4 py-2 hover:bg-neutral-100 dark:border-neutral-600 dark:hover:bg-neutral-800;
@@ -11,6 +18,27 @@
 
     .button-main {
         @apply border-transparent bg-neutral-900 text-white hover:bg-neutral-700 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-300;
+    }
+
+    /* Stacked on a phone, side by side where there is room. */
+    .card {
+        @apply grid flex-1 content-center items-center justify-items-center gap-4 text-center lg:grid-cols-2 lg:gap-16 lg:text-left;
+    }
+
+    .card-front {
+        @apply flex flex-1 flex-col items-center justify-center text-center;
+    }
+
+    .card-details {
+        @apply flex flex-col items-center gap-4 lg:items-start lg:justify-self-start;
+    }
+
+    .card > .korean {
+        @apply lg:justify-self-end;
+    }
+
+    .korean {
+        @apply text-7xl font-semibold break-keep sm:text-8xl lg:text-9xl xl:text-[10rem] lg:leading-tight;
     }
 
     .muted {

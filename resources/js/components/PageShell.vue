@@ -6,7 +6,7 @@ defineProps({
 </script>
 
 <template>
-    <div class="mx-auto flex min-h-screen max-w-xl flex-col gap-6 p-4 sm:py-8">
+    <div class="flex min-h-dvh flex-col gap-6 p-4 sm:px-8 sm:py-6 lg:px-12">
         <header class="flex items-center justify-between">
             <a href="/" class="text-lg font-semibold">LinguaSteps</a>
             <span class="muted">{{ aside }}</span>

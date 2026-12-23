@@ -36,47 +36,51 @@ const levels = computed(() => {
     <PageShell :can-save="canSave" :aside="language">
         <h1 class="sr-only">Your {{ language }} lessons</h1>
 
-        <section aria-label="Today" class="flex flex-col gap-3">
-            <div class="flex items-center justify-between gap-4">
-                <span v-if="due">{{ due }} {{ due === 1 ? 'card' : 'cards' }} to review</span>
-                <span v-else class="muted">No cards to review today</span>
-                <a v-if="due" :href="reviewUrl" class="button">Review</a>
-            </div>
-            <div class="flex items-center justify-between gap-4">
-                <template v-if="next">
-                    <span>Next: {{ next.title }}</span>
-                    <a :href="next.url" class="button button-main">Start lesson</a>
-                </template>
-                <span v-else>You have passed every lesson.</span>
-            </div>
-        </section>
+        <div class="grid gap-8 lg:grid-cols-[20rem_1fr] lg:items-start lg:gap-12">
+            <section aria-label="Today" class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-4">
+                    <span v-if="due">{{ due }} {{ due === 1 ? 'card' : 'cards' }} to review</span>
+                    <span v-else class="muted">No cards to review today</span>
+                    <a v-if="due" :href="reviewUrl" class="button">Review</a>
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                    <template v-if="next">
+                        <span>Next: {{ next.title }}</span>
+                        <a :href="next.url" class="button button-main">Start lesson</a>
+                    </template>
+                    <span v-else>You have passed every lesson.</span>
+                </div>
+            </section>
 
-        <section v-for="level in levels" :key="level.title" class="flex flex-col gap-3">
-            <div class="flex items-baseline justify-between">
-                <h2 class="font-semibold">{{ level.title }}</h2>
-                <span class="muted">{{ level.passed }} of {{ level.lessons.length }} lessons</span>
-            </div>
-            <ProgressBar :label="`${level.title} lessons passed`" :value="level.passed" :max="level.lessons.length" />
-            <ol class="divide-y divide-neutral-200 dark:divide-neutral-800">
-                <li v-for="lesson in level.lessons" :key="lesson.key">
-                    <a
-                        v-if="lesson.isOpen"
-                        :href="lesson.url"
-                        class="flex min-h-11 items-center justify-between gap-4 py-2 hover:underline"
-                    >
-                        <span>{{ lesson.number }}. {{ lesson.title }}</span>
-                        <span v-if="lesson.best !== undefined" class="text-sm text-green-800 dark:text-green-300">
-                            Passed, {{ lesson.best }}%
-                        </span>
-                        <span v-else class="text-sm text-blue-700 dark:text-blue-300">Open</span>
-                    </a>
-                    <div v-else class="muted flex min-h-11 items-center justify-between gap-4 py-2">
-                        <span class="text-base">{{ lesson.number }}. {{ lesson.title }}</span>
-                        <span>Locked</span>
+            <div class="flex min-w-0 flex-col gap-8">
+                <section v-for="level in levels" :key="level.title" class="flex flex-col gap-3">
+                    <div class="flex items-baseline justify-between">
+                        <h2 class="font-semibold">{{ level.title }}</h2>
+                        <span class="muted">{{ level.passed }} of {{ level.lessons.length }} lessons</span>
                     </div>
-                </li>
-            </ol>
-        </section>
+                    <ProgressBar :label="`${level.title} lessons passed`" :value="level.passed" :max="level.lessons.length" />
+                    <ol class="grid gap-x-8 sm:grid-cols-2 xl:grid-cols-3">
+                        <li v-for="lesson in level.lessons" :key="lesson.key" class="border-b border-neutral-200 dark:border-neutral-800">
+                            <a
+                                v-if="lesson.isOpen"
+                                :href="lesson.url"
+                                class="flex min-h-11 items-center justify-between gap-4 py-2 hover:underline"
+                            >
+                                <span>{{ lesson.number }}. {{ lesson.title }}</span>
+                                <span v-if="lesson.best !== undefined" class="text-sm text-green-800 dark:text-green-300">
+                                    Passed, {{ lesson.best }}%
+                                </span>
+                                <span v-else class="text-sm text-blue-700 dark:text-blue-300">Open</span>
+                            </a>
+                            <div v-else class="muted flex min-h-11 items-center justify-between gap-4 py-2">
+                                <span class="text-base">{{ lesson.number }}. {{ lesson.title }}</span>
+                                <span>Locked</span>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+            </div>
+        </div>
 
         <p v-if="canSave" class="muted mt-auto">Your progress is saved in this browser only.</p>
     </PageShell>

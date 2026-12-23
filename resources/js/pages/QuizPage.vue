@@ -121,10 +121,10 @@ function tryAgain() {
                     :audio-file="question.audioFile"
                     hide-text
                 />
-                <p v-else-if="question.type === 'meaning'" lang="ko" class="text-7xl font-semibold break-keep">
+                <p v-else-if="question.type === 'meaning'" lang="ko" class="korean">
                     {{ question.prompt }}
                 </p>
-                <p v-else class="text-3xl font-semibold">{{ question.prompt }}</p>
+                <p v-else class="text-3xl font-semibold lg:text-5xl">{{ question.prompt }}</p>
             </div>
 
             <div v-if="question.type === 'build'" class="flex flex-col gap-4">
@@ -165,13 +165,13 @@ function tryAgain() {
                 </button>
             </div>
 
-            <div v-else class="grid grid-cols-2 gap-3">
+            <div v-else class="grid grid-cols-2 gap-3 lg:grid-cols-4">
                 <button
                     v-for="choice in question.choices"
                     :key="choice"
                     type="button"
                     :lang="question.type === 'meaning' ? null : 'ko'"
-                    class="button min-h-16 text-lg"
+                    class="button min-h-16 text-lg lg:min-h-24 lg:text-2xl"
                     :class="choiceColours(choice)"
                     :disabled="answered !== null"
                     @click="submit(choice)"
