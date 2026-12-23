@@ -50,15 +50,17 @@ async function startQuiz() {
                 No Korean voice found. Listening questions are turned off.
             </p>
 
-            <div aria-live="polite" class="flex flex-1 flex-col items-center justify-center gap-4 text-center">
-                <p lang="ko" class="text-7xl font-semibold break-keep sm:text-8xl">{{ item.text }}</p>
-                <p class="text-xl">{{ item.meaning }}</p>
-                <p v-if="item.pronunciation !== item.meaning" class="muted">{{ item.pronunciation }}</p>
-                <HearButton :key="item.key" :text="item.spokenText" :audio-file="item.audioFile" />
-                <p v-if="item.note" class="max-w-md">{{ item.note }}</p>
+            <div aria-live="polite" class="card">
+                <p lang="ko" class="korean">{{ item.text }}</p>
+                <div class="card-details">
+                    <p class="text-xl lg:text-3xl">{{ item.meaning }}</p>
+                    <p v-if="item.pronunciation !== item.meaning" class="muted">{{ item.pronunciation }}</p>
+                    <HearButton :key="item.key" :text="item.spokenText" :audio-file="item.audioFile" />
+                    <p v-if="item.note" class="max-w-md">{{ item.note }}</p>
+                </div>
             </div>
 
-            <div class="flex justify-between gap-4">
+            <div class="flex justify-between gap-4 lg:justify-center lg:*:min-w-48">
                 <a v-if="index === 0" href="/" class="button">All lessons</a>
                 <button v-else type="button" class="button" @click="index--">Back</button>
                 <button v-if="isLast" type="button" class="button button-main" @click="startQuiz">Take the quiz</button>
